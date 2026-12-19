@@ -1,0 +1,17 @@
+{
+  "app_name": "Gold Seller Bot",
+  "version": "1.0.0",
+  "auto_send": true,
+  "log_level": "INFO",
+  "gui_theme": "dark",
+  "ollama": {
+    "endpoint": "http://localhost:11434",
+    "model": "qwen3:latest",
+    "temperature": 0.7,
+    "max_tokens": 300
+  },
+  "telegram": {
+    "session_name": "gold_seller_session",
+    "timeout": 30
+  }
+}
