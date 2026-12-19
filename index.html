@@ -5,8 +5,25 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>YAKINUTAMA - Tenda Modern & Berkualitas</title>
     <link rel="stylesheet" href="style.css">
+
+    <!-- Google Ads Script - Uncomment dan isi dengan data-ad-client Anda -->
+    <!--
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX"
+         crossorigin="anonymous"></script>
+    -->
 </head>
 <body>
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loader"></div>
+    </div>
+
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- Floating Particles -->
+    <div class="particles-container" id="particlesContainer"></div>
+
     <!-- Header -->
     <header class="header">
         <div class="container">
@@ -26,7 +43,7 @@
     <section id="home" class="hero">
         <div class="container">
             <div class="hero-content">
-                <h2>Tenda Modern untuk Setiap Acara</h2>
+                <h2><span class="typing-text" id="typingText"></span></h2>
                 <p>Temukan tenda berkualitas dengan desain kekinian untuk segala kebutuhan Anda</p>
                 <a href="#produk" class="btn btn-primary">Lihat Produk</a>
                 <a href="#kontak" class="btn btn-secondary">Hubungi Kami</a>
@@ -38,132 +55,24 @@
     <section id="produk" class="produk">
         <div class="container">
             <h2 class="section-title">Koleksi Tenda Kami</h2>
+
+            <!-- Google Ads Slot - Banner Atas -->
+            <div class="ads-slot ads-banner">
+                <!-- Tempatkan kode Google Ads di sini -->
+                <!-- <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="XXXXXXXXXX" data-ad-format="horizontal"></ins> -->
+                <p class="ads-placeholder">Google Ads Banner Slot</p>
+            </div>
+
+            <!-- Produk Grid - akan diisi oleh JavaScript dari products.json -->
             <div class="produk-grid">
-                <!-- Produk 1 -->
-                <div class="produk-card">
-                    <div class="produk-image">
-                        <img src="https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?w=400&h=300&fit=crop" alt="Tenda Camping">
-                    </div>
-                    <div class="produk-info">
-                        <h3>Tenda Camping Premium</h3>
-                        <p class="produk-desc">Tenda camping dengan material waterproof, cocok untuk petualangan outdoor</p>
-                        <div class="produk-specs">
-                            <span class="spec">Kapasitas: 4 orang</span>
-                            <span class="spec">Material: Waterproof</span>
-                        </div>
-                        <div class="produk-price">
-                            <span class="price">Rp 850.000</span>
-                        </div>
-                        <a href="https://wa.me/6281234567890?text=Halo, saya tertarik dengan Tenda Camping Premium" class="btn btn-order" target="_blank">
-                            Pesan via WhatsApp
-                        </a>
-                    </div>
-                </div>
+                <!-- Produk akan dirender secara otomatis dari products.json -->
+            </div>
 
-                <!-- Produk 2 -->
-                <div class="produk-card">
-                    <div class="produk-image">
-                        <img src="https://images.unsplash.com/photo-1551632811-561732d1e306?w=400&h=300&fit=crop" alt="Tenda Glamping">
-                    </div>
-                    <div class="produk-info">
-                        <h3>Tenda Glamping Luxury</h3>
-                        <p class="produk-desc">Tenda glamping dengan desain elegan, sempurna untuk liburan mewah</p>
-                        <div class="produk-specs">
-                            <span class="spec">Kapasitas: 6 orang</span>
-                            <span class="spec">Material: Premium Canvas</span>
-                        </div>
-                        <div class="produk-price">
-                            <span class="price">Rp 1.500.000</span>
-                        </div>
-                        <a href="https://wa.me/6281234567890?text=Halo, saya tertarik dengan Tenda Glamping Luxury" class="btn btn-order" target="_blank">
-                            Pesan via WhatsApp
-                        </a>
-                    </div>
-                </div>
-
-                <!-- Produk 3 -->
-                <div class="produk-card">
-                    <div class="produk-image">
-                        <img src="https://images.unsplash.com/photo-1523987355523-c7b5b0dd90a7?w=400&h=300&fit=crop" alt="Tenda Event">
-                    </div>
-                    <div class="produk-info">
-                        <h3>Tenda Event Pro</h3>
-                        <p class="produk-desc">Tenda untuk acara dan event, kokoh dan mudah dipasang</p>
-                        <div class="produk-specs">
-                            <span class="spec">Ukuran: 6x6 meter</span>
-                            <span class="spec">Material: Heavy Duty</span>
-                        </div>
-                        <div class="produk-price">
-                            <span class="price">Rp 2.200.000</span>
-                        </div>
-                        <a href="https://wa.me/6281234567890?text=Halo, saya tertarik dengan Tenda Event Pro" class="btn btn-order" target="_blank">
-                            Pesan via WhatsApp
-                        </a>
-                    </div>
-                </div>
-
-                <!-- Produk 4 -->
-                <div class="produk-card">
-                    <div class="produk-image">
-                        <img src="https://images.unsplash.com/photo-1533669955142-6a73332af4db?w=400&h=300&fit=crop" alt="Tenda Portable">
-                    </div>
-                    <div class="produk-info">
-                        <h3>Tenda Portable Quick</h3>
-                        <p class="produk-desc">Tenda portable yang praktis, bisa dipasang dalam hitungan menit</p>
-                        <div class="produk-specs">
-                            <span class="spec">Kapasitas: 2 orang</span>
-                            <span class="spec">Material: Lightweight</span>
-                        </div>
-                        <div class="produk-price">
-                            <span class="price">Rp 450.000</span>
-                        </div>
-                        <a href="https://wa.me/6281234567890?text=Halo, saya tertarik dengan Tenda Portable Quick" class="btn btn-order" target="_blank">
-                            Pesan via WhatsApp
-                        </a>
-                    </div>
-                </div>
-
-                <!-- Produk 5 -->
-                <div class="produk-card">
-                    <div class="produk-image">
-                        <img src="https://images.unsplash.com/photo-1517824806704-9040b037703b?w=400&h=300&fit=crop" alt="Tenda Family">
-                    </div>
-                    <div class="produk-info">
-                        <h3>Tenda Family Large</h3>
-                        <p class="produk-desc">Tenda keluarga dengan ruang luas, nyaman untuk camping bersama</p>
-                        <div class="produk-specs">
-                            <span class="spec">Kapasitas: 8 orang</span>
-                            <span class="spec">Material: Waterproof</span>
-                        </div>
-                        <div class="produk-price">
-                            <span class="price">Rp 1.800.000</span>
-                        </div>
-                        <a href="https://wa.me/6281234567890?text=Halo, saya tertarik dengan Tenda Family Large" class="btn btn-order" target="_blank">
-                            Pesan via WhatsApp
-                        </a>
-                    </div>
-                </div>
-
-                <!-- Produk 6 -->
-                <div class="produk-card">
-                    <div class="produk-image">
-                        <img src="https://images.unsplash.com/photo-1478131143081-80f7f84ca84d?w=400&h=300&fit=crop" alt="Tenda Dome">
-                    </div>
-                    <div class="produk-info">
-                        <h3>Tenda Dome Sport</h3>
-                        <p class="produk-desc">Tenda dome dengan desain aerodinamis, tahan angin kuat</p>
-                        <div class="produk-specs">
-                            <span class="spec">Kapasitas: 3 orang</span>
-                            <span class="spec">Material: Windproof</span>
-                        </div>
-                        <div class="produk-price">
-                            <span class="price">Rp 650.000</span>
-                        </div>
-                        <a href="https://wa.me/6281234567890?text=Halo, saya tertarik dengan Tenda Dome Sport" class="btn btn-order" target="_blank">
-                            Pesan via WhatsApp
-                        </a>
-                    </div>
-                </div>
+            <!-- Google Ads Slot - Banner Bawah -->
+            <div class="ads-slot ads-banner">
+                <!-- Tempatkan kode Google Ads di sini -->
+                <!-- <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="XXXXXXXXXX" data-ad-format="horizontal"></ins> -->
+                <p class="ads-placeholder">Google Ads Banner Slot</p>
             </div>
         </div>
     </section>
@@ -172,6 +81,14 @@
     <section id="kontak" class="kontak">
         <div class="container">
             <h2 class="section-title">Hubungi Kami</h2>
+
+            <!-- Google Ads Slot - Square Banner -->
+            <div class="ads-slot ads-square">
+                <!-- Tempatkan kode Google Ads di sini -->
+                <!-- <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="XXXXXXXXXX" data-ad-format="rectangle"></ins> -->
+                <p class="ads-placeholder">Google Ads Square Slot</p>
+            </div>
+
             <div class="kontak-content">
                 <div class="kontak-info">
                     <div class="kontak-item">
@@ -213,6 +130,13 @@
             <p>&copy; 2024 YAKINUTAMA. Semua hak dilindungi.</p>
         </div>
     </footer>
+
+    <!-- Google Ads Initialization - Uncomment setelah mengisi data-ad-client -->
+    <!--
+    <script>
+        (adsbygoogle = window.adsbygoogle || []).push({});
+    </script>
+    -->
 
     <script src="script.js"></script>
 </body>

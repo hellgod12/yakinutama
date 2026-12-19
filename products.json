@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "nama": "Tenda Camping Premium",
+    "foto": "images/1.jpg",
+    "deskripsi": "Tenda camping dengan material waterproof, cocok untuk petualangan outdoor",
+    "harga": 850000,
+    "spesifikasi": [
+      "Kapasitas: 4 orang",
+      "Material: Waterproof"
+    ],
+    "whatsapp": "6281234567890"
+  },
+  {
+    "id": 2,
+    "nama": "Tenda Glamping Luxury",
+    "foto": "images/2.jpg",
+    "deskripsi": "Tenda glamping dengan desain elegan, sempurna untuk liburan mewah",
+    "harga": 1500000,
+    "spesifikasi": [
+      "Kapasitas: 6 orang",
+      "Material: Premium Canvas"
+    ],
+    "whatsapp": "6281234567890"
+  },
+  {
+    "id": 3,
+    "nama": "Tenda Event Pro",
+    "foto": "images/3.jpg",
+    "deskripsi": "Tenda untuk acara dan event, kokoh dan mudah dipasang",
+    "harga": 2200000,
+    "spesifikasi": [
+      "Ukuran: 6x6 meter",
+      "Material: Heavy Duty"
+    ],
+    "whatsapp": "6281234567890"
+  },
+  {
+    "id": 4,
+    "nama": "Tenda Portable Quick",
+    "foto": "images/4.jpg",
+    "deskripsi": "Tenda portable yang praktis, bisa dipasang dalam hitungan menit",
+    "harga": 450000,
+    "spesifikasi": [
+      "Kapasitas: 2 orang",
+      "Material: Lightweight"
+    ],
+    "whatsapp": "6281234567890"
+  },
+  {
+    "id": 5,
+    "nama": "Tenda Family Large",
+    "foto": "images/5.jpg",
+    "deskripsi": "Tenda keluarga dengan ruang luas, nyaman untuk camping bersama",
+    "harga": 1800000,
+    "spesifikasi": [
+      "Kapasitas: 8 orang",
+      "Material: Waterproof"
+    ],
+    "whatsapp": "6281234567890"
+  },
+  {
+    "id": 6,
+    "nama": "Tenda Dome Sport",
+    "foto": "images/6.jpg",
+    "deskripsi": "Tenda dome dengan desain aerodinamis, tahan angin kuat",
+    "harga": 650000,
+    "spesifikasi": [
+      "Kapasitas: 3 orang",
+      "Material: Windproof"
+    ],
+    "whatsapp": "6281234567890"
+  }
+]
